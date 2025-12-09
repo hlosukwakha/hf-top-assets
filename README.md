@@ -45,7 +45,7 @@ pip install requests
 Clone or copy this script into a file, for example:
 
 ```bash
-git clone https://github.com/your-user/hf-top-assets.git
+git clone https://github.com/hlosukwakha/hf-top-assets.git
 cd hf-top-assets
 ```
 
